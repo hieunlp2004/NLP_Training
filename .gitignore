@@ -1,0 +1,15 @@
+# Các file/thư mục Git bỏ qua
+venv/
+__pycache__/
+*.pyc
+.python-version
+.idea/
+.vscode/
+
+# Data & Models (Dành cho NLP dự án Mini_pj1)
+**/data/*.pkl
+**/data/*.json
+**/data/*.faiss
+**/data/*.npy
+**/data/chiaki_products.json
+**/data/corpus.json
